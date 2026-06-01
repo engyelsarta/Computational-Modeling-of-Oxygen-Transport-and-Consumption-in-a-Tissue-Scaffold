@@ -1,0 +1,338 @@
+Transcript Start Time:  17:07:09, 01 Feb 2026 Egypt Standard Time 
+Current Directory: "C:\Users\Engy"
+
+Build Time: Jun 16 2025 10:42:46 EDT 
+Executable Path: E:/ANSYS 2025/ANSYS Inc/ANSYS Student/v252/fluent/ntbin/win64/fluent.exe
+
+-------------------------------------------------------------------------------------------
+ID    Hostname         Core  O.S.         PID    Vendor                                   
+-------------------------------------------------------------------------------------------
+n1    LAPTOP-P7D44K18  2/12  Windows-x64  14252  AMD Ryzen 5 7535HS with Radeon Graphics  
+n0*   LAPTOP-P7D44K18  1/12  Windows-x64  22712  AMD Ryzen 5 7535HS with Radeon Graphics  
+host  LAPTOP-P7D44K18        Windows-x64  1220   AMD Ryzen 5 7535HS with Radeon Graphics  
+
+MPI Option Selected: intel
+Selected system interconnect: default
+-------------------------------------------------------------------------------------------
+
+Cortex Process ID: 5340 
+License Server Path: () 
+Fast-loading "E:\ANSYS 2025\ANSYS Inc\ANSYS Student\v252\fluent\fluent25.2.0\\addons\afd\lib\hdfio.bin"
+Done.
+Multicore SMT processors detected. Processor affinity set!
+Reading setting file in cache: "E:\uni\year 2\1st semester\Biotransport\Final Project\geometry & meshing\geometry_meshing_files\dp4\FFF-1\Fluent\FFF-1.set"
+
+Reading from LAPTOP-P7D44K18:"E:\uni\year 2\1st semester\Biotransport\Final Project\geometry & meshing\geometry_meshing_files\dp4\FFF-1\Fluent\FFF-1-Setup-Output.cas.h5" in NODE0 mode ...
+  Reading mesh ...
+      126934 cells,     2 cell zones ...
+         108478 tetrahedral cells,  zone id: 3
+          18456 tetrahedral cells,  zone id: 6
+      287758 faces,    16 face zones ...
+              2 mixed wall faces,  zone id: 18
+              3 mixed wall faces,  zone id: 17
+           7207 mixed wall faces,  zone id: 16
+           7207 mixed wall faces,  zone id: 20
+              2 mixed wall faces,  zone id: 14
+           2868 mixed wall faces,  zone id: 5
+           2868 mixed wall faces,  zone id: 19
+         208236 triangular interior faces,  zone id: 1
+          31899 triangular interior faces,  zone id: 2
+           1166 triangular velocity-inlet faces,  zone id: 7
+           1172 triangular pressure-outlet faces,  zone id: 8
+           5076 triangular wall faces,  zone id: 9
+           2866 triangular interface faces,  zone id: 10
+           2866 triangular interface faces,  zone id: 11
+           7160 triangular interface faces,  zone id: 12
+           7160 triangular interface faces,  zone id: 13
+       28214 nodes,     1 node zone  ...
+Warning: reading 4 partition grid onto 2 compute node machine.
+         Combining every 2 partitions.
+  Done.
+
+
+
+Building...
+     mesh
+	distributing mesh
+		pairs..,
+		parts..,
+		faces..,
+		nodes..,
+		shadow nodes..,
+		cells..,
+        bandwidth reduction using Reverse Cuthill-McKee: 63374/1348 = 47.0134
+     materials,
+     interface,
+     domains,
+	mixture
+     zones,
+	contact_region_2-trg
+	contact_region_2-src
+	contact_region-trg
+	contact_region-src
+	walls
+	outlet
+	inlet
+	interior-porousity
+	interior-enclosure_enclosure
+	wall-14
+	wall-15
+	wall-17
+	wall-18
+	wall-5
+	wall-5-shadow
+	wall-16
+	wall-16-shadow
+	porousity
+	enclosure_enclosureSliding interface contact_region_2 already defined, skipped.
+Sliding interface contact_region already defined, skipped.
+
+     mesh interfaces,Setting enclosure_enclosure (mixture) ... Done.
+Setting porousity (mixture) ... Done.
+ Setting zone id of enclosure_enclosure to 3.
+ Setting zone id of porousity to 6.
+ Setting zone id of wall-16-shadow to 20.
+ Setting zone id of wall-16 to 16.
+ Setting zone id of wall-5-shadow to 19.
+ Setting zone id of wall-5 to 5.
+ Setting zone id of wall-18 to 18.
+ Setting zone id of wall-17 to 17.
+ Setting zone id of wall-15 to 15.
+ Setting zone id of wall-14 to 14.
+ Setting zone id of interior-enclosure_enclosure to 1.
+ Setting zone id of interior-porousity to 2.
+ Setting zone id of inlet to 7.
+ Setting zone id of outlet to 8.
+ Setting zone id of walls to 9.
+ Setting zone id of contact_region-src to 10.
+ Setting zone id of contact_region-trg to 11.
+ Setting zone id of contact_region_2-src to 12.
+ Setting zone id of contact_region_2-trg to 13.
+Done.
+Setting enclosure_enclosure (mixture) ... Done.
+Setting porousity (mixture) ... Done.
+Setting wall-16-shadow (mixture) ... Done.
+Setting wall-16 (mixture) ... Done.
+Setting wall-5-shadow (mixture) ... Done.
+Setting wall-5 (mixture) ... Done.
+Setting wall-18 (mixture) ... Done.
+Setting wall-17 (mixture) ... Done.
+Setting wall-15 (mixture) ... Done.
+Setting wall-14 (mixture) ... Done.
+Setting interior-enclosure_enclosure (mixture) ... Done.
+Setting interior-porousity (mixture) ... Done.
+Setting inlet (mixture) ... Done.
+Setting outlet (mixture) ... Done.
+Setting walls (mixture) ... Done.
+Setting contact_region-src (mixture) ... Done.
+Setting contact_region-trg (mixture) ... Done.
+Setting contact_region_2-src (mixture) ... Done.
+Setting contact_region_2-trg (mixture) ... Done.
+
+     parallel,
+
+Info: At least one many-to-many mesh interface is found in the case file. Such mesh interfaces will not be available in a future release of Fluent. It is recommended to convert to the current default one-to-one mesh interfaces with the following text command:
+/define/mesh-interfaces/one-to-one-pairing? yes
+
+Done.
+
+Preparing mesh for display...
+Note: zone-surface: cannot create surface from sliding interface zone.
+Creating empty surface.
+Note: zone-surface: cannot create surface from sliding interface zone.
+Creating empty surface.
+Note: zone-surface: cannot create surface from sliding interface zone.
+Creating empty surface.
+Note: zone-surface: cannot create surface from sliding interface zone.
+Creating empty surface.
+Note: zone-surface: cannot create surface from sliding interface zone.
+Creating empty surface.
+Note: zone-surface: cannot create surface from sliding interface zone.
+Creating empty surface.
+Note: zone-surface: cannot create surface from sliding interface zone.
+Creating empty surface.
+Note: zone-surface: cannot create surface from sliding interface zone.
+Creating empty surface.
+Done.
+
+Setting Post Processing and Surfaces information ...	 Done.
+WB->Fluent:Parameter name:inlet_velocity, value:0.001
+WB->Fluent:Parameter name:Vmax, value:0.0001
+"Updating Setup cell..."
+WB->Fluent:Parameter name:inlet_velocity, value:0.001
+WB->Fluent:Parameter name:Vmax, value:0.0001
+"Updating Solution cell..."
+
+Reading from LAPTOP-P7D44K18:"E:\uni\year 2\1st semester\Biotransport\Final Project\geometry & meshing\geometry_meshing_files\dp4\FFF-1\Fluent\FFF-1-8-00200.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+WB->Fluent:Parameter name:inlet_velocity, value:0.001
+WB->Fluent:Parameter name:Vmax, value:0.0001
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega          o2     time/iter
+   200  1.7189e-05  1.0254e-07  1.0713e-07  2.1927e-07  4.7987e-02  1.3440e-03  1.1036e-03  0:00:00  100
+   201  2.4585e-03  3.9930e-04  3.8015e-03  3.9372e-04  5.9029e-01  1.3936e-03  1.3889e-03  0:02:13   99
+   202  3.7322e-01  2.8798e-04  2.5768e-03  2.7773e-04  1.3703e-01  1.4347e-03  6.7678e-04  0:02:14   98
+   203  4.5279e-01  1.4805e-03  4.0686e-03  1.4585e-03  8.2740e-02  1.3834e-03  7.8106e-04  0:02:11   97
+
+ Reversed flow on 1 face (0.1% area) of pressure-outlet 8.
+   204  4.7794e-01  1.4854e-03  3.5618e-03  1.4509e-03  6.6675e-02  1.4957e-03  7.4759e-04  0:02:08   96
+   205  4.6287e-01  1.3178e-03  3.0093e-03  1.2830e-03  5.9765e-02  1.4296e-03  7.7214e-04  0:02:03   95
+   206  4.3402e-01  1.1683e-03  2.5884e-03  1.1401e-03  5.6070e-02  1.4237e-03  5.1562e-04  0:01:58   94
+   207  3.9077e-01  9.9287e-04  2.1597e-03  9.7319e-04  5.3847e-02  1.4076e-03  6.2551e-04  0:01:54   93
+   208  3.4214e-01  8.2537e-04  1.7440e-03  8.1261e-04  5.2409e-02  1.3912e-03  5.3937e-04  0:01:52   92
+   209  2.9513e-01  6.8461e-04  1.3856e-03  6.7591e-04  5.1421e-02  1.4313e-03  6.4255e-04  0:01:49   91
+   210  2.5170e-01  5.6887e-04  1.0916e-03  5.6303e-04  5.0717e-02  1.3548e-03  4.3031e-04  0:01:46   90
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega          o2     time/iter
+   211  2.1238e-01  4.7416e-04  8.5712e-04  4.6970e-04  5.0189e-02  1.4003e-03  5.7674e-04  0:01:44   89
+   212  1.7768e-01  3.9643e-04  6.7290e-04  3.9265e-04  4.9785e-02  1.4238e-03  5.8733e-04  0:01:41   88
+   213  1.4763e-01  3.3308e-04  5.2951e-04  3.3003e-04  4.9461e-02  1.3555e-03  6.3599e-04  0:01:47   87
+   214  1.2236e-01  2.7988e-04  4.1934e-04  2.7768e-04  4.9204e-02  1.3553e-03  3.9849e-04  0:01:42   86
+   215  1.0124e-01  2.3557e-04  3.3529e-04  2.3425e-04  4.8988e-02  1.3755e-03  5.4261e-04  0:01:38   85
+   216  8.3709e-02  1.9857e-04  2.7009e-04  1.9782e-04  4.8811e-02  1.3365e-03  4.9279e-04  0:01:34   84
+   217  6.9232e-02  1.6749e-04  2.1886e-04  1.6710e-04  4.8659e-02  1.4744e-03  6.0402e-04  0:01:31   83
+   218  5.7306e-02  1.4141e-04  1.7832e-04  1.4122e-04  4.8532e-02  1.4674e-03  4.3651e-04  0:01:28   82
+   219  4.7482e-02  1.1949e-04  1.4607e-04  1.1951e-04  4.8420e-02  1.3835e-03  6.2999e-04  0:01:26   81
+   220  3.9422e-02  1.0104e-04  1.2031e-04  1.0122e-04  4.8327e-02  1.3264e-03  6.3818e-04  0:01:24   80
+   221  3.2814e-02  8.5624e-05  9.9632e-05  8.5862e-05  4.8243e-02  1.4104e-03  7.8106e-04  0:01:22   79
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega          o2     time/iter
+   222  2.7389e-02  7.2649e-05  8.2944e-05  7.2947e-05  4.8172e-02  1.4170e-03  5.9267e-04  0:01:22   78
+   223  2.2935e-02  6.1755e-05  6.9360e-05  6.2093e-05  4.8107e-02  1.4013e-03  6.6188e-04  0:01:23   77
+   224  1.9261e-02  5.2527e-05  5.8261e-05  5.2939e-05  4.8052e-02  1.4061e-03  5.9706e-04  0:01:23   76
+   225  1.6221e-02  4.4760e-05  4.9123e-05  4.5227e-05  4.8001e-02  1.4155e-03  7.1820e-04  0:01:21   75
+   226  1.3694e-02  3.8177e-05  4.1570e-05  3.8688e-05  4.7958e-02  1.4316e-03  4.7480e-04  0:01:19   74
+   227  1.1590e-02  3.2652e-05  3.5306e-05  3.3172e-05  4.7917e-02  1.4066e-03  5.9757e-04  0:01:17   73
+   228  9.8354e-03  2.7938e-05  3.0076e-05  2.8449e-05  4.7883e-02  1.3828e-03  6.3703e-04  0:01:16   72
+   229  8.3653e-03  2.3985e-05  2.5679e-05  2.4431e-05  4.7850e-02  1.3938e-03  7.4988e-04  0:01:15   71
+   230  7.1297e-03  2.0611e-05  2.1998e-05  2.0995e-05  4.7823e-02  1.3509e-03  5.1216e-04  0:01:13   70
+   231  6.0873e-03  1.7760e-05  1.8888e-05  1.8099e-05  4.7796e-02  1.4432e-03  5.9961e-04  0:01:12   69
+   232  5.2113e-03  1.5310e-05  1.6254e-05  1.5620e-05  4.7774e-02  1.3725e-03  5.3810e-04  0:01:11   68
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega          o2     time/iter
+   233  4.4685e-03  1.3261e-05  1.4024e-05  1.3516e-05  4.7752e-02  1.3810e-03  6.9432e-04  0:01:10   67
+   234  3.8418e-03  1.1464e-05  1.2132e-05  1.1709e-05  4.7735e-02  1.3393e-03  4.7030e-04  0:01:08   66
+   235  3.3088e-03  9.9597e-06  1.0515e-05  1.0174e-05  4.7716e-02  1.4465e-03  5.7133e-04  0:01:07   65
+   236  2.8558e-03  8.6314e-06  9.1265e-06  8.8382e-06  4.7702e-02  1.4112e-03  5.3847e-04  0:01:06   64
+   237  2.4687e-03  7.5276e-06  7.9542e-06  7.7208e-06  4.7686e-02  1.3901e-03  7.0141e-04  0:01:04   63
+   238  2.1384e-03  6.5718e-06  6.9374e-06  6.7540e-06  4.7674e-02  1.3843e-03  4.8573e-04  0:01:03   62
+   239  1.8532e-03  5.7591e-06  6.0765e-06  5.9342e-06  4.7661e-02  1.3486e-03  5.9842e-04  0:01:02   61
+   240  1.6134e-03  5.0320e-06  5.3232e-06  5.2207e-06  4.7651e-02  1.3644e-03  6.0923e-04  0:01:02   60
+   241  1.4061e-03  4.4256e-06  4.6686e-06  4.6116e-06  4.7640e-02  1.4816e-03  6.3850e-04  0:01:00   59
+   242  1.2286e-03  3.8935e-06  4.1040e-06  4.0372e-06  4.7632e-02  1.4282e-03  4.7350e-04  0:00:59   58
+   243  1.0745e-03  3.4321e-06  3.6106e-06  3.5695e-06  4.7622e-02  1.4321e-03  6.2406e-04  0:00:58   57
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega          o2     time/iter
+   244  9.4235e-04  3.0420e-06  3.1928e-06  3.1551e-06  4.7615e-02  1.3400e-03  5.4935e-04  0:00:57   56
+   245  8.2586e-04  2.7090e-06  2.8127e-06  2.7943e-06  4.7607e-02  1.4478e-03  6.9782e-04  0:00:58   55
+   246  7.2881e-04  2.3950e-06  2.4866e-06  2.4668e-06  4.7601e-02  1.4354e-03  4.7931e-04  0:00:56   54
+   247  6.4223e-04  2.1514e-06  2.1942e-06  2.2034e-06  4.7593e-02  1.4448e-03  5.6161e-04  0:00:55   53
+   248  5.6982e-04  1.9170e-06  1.9546e-06  1.9665e-06  4.7588e-02  1.3039e-03  5.2422e-04  0:00:54   52
+   249  5.0214e-04  1.7137e-06  1.7433e-06  1.7633e-06  4.7582e-02  1.3916e-03  6.9768e-04  0:00:52   51
+   250  4.4668e-04  1.5104e-06  1.5478e-06  1.5976e-06  4.7577e-02  1.3703e-03  4.6487e-04  0:00:52   50
+   251  3.9979e-04  1.3649e-06  1.4042e-06  1.4609e-06  4.7571e-02  1.4163e-03  5.4482e-04  0:00:52   49
+   252  3.6118e-04  1.2289e-06  1.2659e-06  1.3415e-06  4.7568e-02  1.4184e-03  5.4540e-04  0:00:52   48
+   253  3.2154e-04  1.1219e-06  1.1418e-06  1.2223e-06  4.7562e-02  1.3660e-03  6.3593e-04  0:00:51   47
+   254  2.8806e-04  1.0247e-06  1.0383e-06  1.1203e-06  4.7559e-02  1.3276e-03  4.5325e-04  0:00:49   46
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega          o2     time/iter
+   255  2.5633e-04  9.2340e-07  9.2621e-07  1.0134e-06  4.7554e-02  1.3823e-03  5.7429e-04  0:00:48   45
+   256  2.3306e-04  8.3981e-07  8.3992e-07  9.3531e-07  4.7552e-02  1.3380e-03  5.3289e-04  0:00:47   44
+   257  2.0906e-04  7.7490e-07  7.7188e-07  8.7064e-07  4.7547e-02  1.3934e-03  7.5597e-04  0:00:46   43
+   258  1.8963e-04  7.0112e-07  7.0621e-07  7.9329e-07  4.7545e-02  1.4091e-03  5.3731e-04  0:00:45   42
+   259  1.7306e-04  6.4010e-07  6.4320e-07  7.3479e-07  4.7541e-02  1.3891e-03  6.1132e-04  0:00:44   41
+   260  1.5772e-04  5.8493e-07  6.0009e-07  7.0080e-07  4.7538e-02  1.3017e-03  5.6932e-04  0:00:44   40
+   261  1.4311e-04  5.5854e-07  5.5555e-07  6.5987e-07  4.7535e-02  1.3809e-03  6.7275e-04  0:00:43   39
+   262  1.3306e-04  5.0711e-07  5.2205e-07  6.0331e-07  4.7533e-02  1.3588e-03  5.4567e-04  0:00:42   38
+   263  1.2007e-04  4.7581e-07  4.8119e-07  5.6345e-07  4.7529e-02  1.3662e-03  6.2715e-04  0:00:40   37
+   264  1.1327e-04  4.2505e-07  4.3977e-07  4.9436e-07  4.7528e-02  1.3115e-03  5.2908e-04  0:00:43   36
+   265  1.0535e-04  4.0752e-07  4.1169e-07  4.9245e-07  4.7525e-02  1.4200e-03  6.5352e-04  0:00:41   35
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega          o2     time/iter
+   266  9.7286e-05  3.7543e-07  3.8815e-07  4.7230e-07  4.7523e-02  1.3768e-03  4.8238e-04  0:00:40   34
+   267  9.0394e-05  3.6355e-07  3.6096e-07  4.4719e-07  4.7520e-02  1.3461e-03  6.2410e-04  0:00:38   33
+   268  8.4289e-05  3.3660e-07  3.3385e-07  4.3264e-07  4.7519e-02  1.3173e-03  5.7668e-04  0:00:37   32
+   269  8.0021e-05  3.1934e-07  3.1196e-07  4.3758e-07  4.7516e-02  1.4343e-03  7.0749e-04  0:00:36   31
+   270  7.6840e-05  3.0404e-07  2.9641e-07  4.2560e-07  4.7515e-02  1.3421e-03  5.2714e-04  0:00:34   30
+   271  7.1922e-05  2.9612e-07  2.9097e-07  3.9459e-07  4.7512e-02  1.4042e-03  5.9575e-04  0:00:33   29
+   272  6.9131e-05  2.9026e-07  2.9652e-07  3.8629e-07  4.7511e-02  1.2877e-03  5.2453e-04  0:00:33   28
+   273  6.0055e-05  2.8348e-07  2.9595e-07  3.7672e-07  4.7509e-02  1.4374e-03  7.0345e-04  0:00:31   27
+   274  5.8321e-05  2.7002e-07  2.8256e-07  3.5467e-07  4.7507e-02  1.3137e-03  5.0094e-04  0:00:30   26
+   275  5.4915e-05  2.5072e-07  2.8817e-07  3.5827e-07  4.7505e-02  1.3472e-03  5.6887e-04  0:00:28   25
+   276  5.4250e-05  2.5154e-07  2.6921e-07  3.4690e-07  4.7504e-02  1.3248e-03  5.2905e-04  0:00:27   24
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega          o2     time/iter
+   277  4.7823e-05  2.2774e-07  2.5455e-07  3.5403e-07  4.7502e-02  1.4382e-03  7.0523e-04  0:00:26   23
+   278  4.8738e-05  2.1967e-07  2.3220e-07  3.5249e-07  4.7501e-02  1.3505e-03  5.7033e-04  0:00:25   22
+   279  4.5549e-05  2.0420e-07  2.2102e-07  3.3971e-07  4.7499e-02  1.4033e-03  5.8060e-04  0:00:25   21
+   280  4.6287e-05  2.0588e-07  2.0595e-07  3.6084e-07  4.7499e-02  1.3331e-03  5.4266e-04  0:00:23   20
+   281  4.2115e-05  2.0933e-07  1.9853e-07  3.7412e-07  4.7497e-02  1.4322e-03  7.4333e-04  0:00:22   19
+   282  4.1475e-05  2.0923e-07  1.9877e-07  3.6888e-07  4.7496e-02  1.3477e-03  5.4290e-04  0:00:21   18
+   283  3.8365e-05  2.0139e-07  1.9310e-07  3.5239e-07  4.7494e-02  1.3915e-03  6.7687e-04  0:00:20   17
+   284  3.8185e-05  1.9768e-07  1.8549e-07  3.4380e-07  4.7493e-02  1.3619e-03  5.9188e-04  0:00:18   16
+   285  3.7903e-05  1.9363e-07  1.8004e-07  3.2880e-07  4.7492e-02  1.4455e-03  7.2409e-04  0:00:17   15
+   286  3.8763e-05  1.8046e-07  1.6484e-07  3.1460e-07  4.7491e-02  1.3682e-03  4.7373e-04  0:00:16   14
+   287  3.7253e-05  1.7647e-07  1.4800e-07  3.1078e-07  4.7490e-02  1.4106e-03  6.0318e-04  0:00:15   13
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega          o2     time/iter
+   288  3.6129e-05  1.7570e-07  1.4142e-07  3.0948e-07  4.7489e-02  1.3053e-03  5.3163e-04  0:00:14   12
+   289  3.3331e-05  1.8676e-07  1.4524e-07  3.1198e-07  4.7488e-02  1.4618e-03  7.4042e-04  0:00:12   11
+   290  3.2650e-05  1.8450e-07  1.4611e-07  2.9898e-07  4.7487e-02  1.3107e-03  6.0197e-04  0:00:11   10
+   291  3.0582e-05  1.8172e-07  1.3945e-07  2.9188e-07  4.7486e-02  1.4286e-03  5.8431e-04  0:00:10    9
+   292  3.2946e-05  1.7397e-07  1.3324e-07  3.0620e-07  4.7485e-02  1.4103e-03  5.2659e-04  0:00:09    8
+   293  2.9299e-05  1.6735e-07  1.3209e-07  3.1987e-07  4.7484e-02  1.4782e-03  7.2377e-04  0:00:08    7
+   294  3.1058e-05  1.5993e-07  1.3807e-07  3.4597e-07  4.7483e-02  1.3444e-03  5.5143e-04  0:00:07    6
+   295  3.0266e-05  1.6054e-07  1.4065e-07  3.6260e-07  4.7482e-02  1.4362e-03  6.9212e-04  0:00:06    5
+   296  3.0165e-05  1.5743e-07  1.3815e-07  3.5154e-07  4.7482e-02  1.3674e-03  6.0721e-04  0:00:05    4
+   297  2.9576e-05  1.4098e-07  1.4108e-07  3.2228e-07  4.7480e-02  1.3983e-03  7.1505e-04  0:00:03    3
+   298  3.1173e-05  1.3613e-07  1.4660e-07  3.1191e-07  4.7480e-02  1.3878e-03  5.3653e-04  0:00:02    2
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega          o2     time/iter
+   299  2.8666e-05  1.3926e-07  1.5503e-07  2.9628e-07  4.7479e-02  1.3873e-03  6.5158e-04  0:00:01    1
+   300  2.9966e-05  1.3860e-07  1.6028e-07  2.7731e-07  4.7478e-02  1.3702e-03  5.6604e-04  0:00:00    0
+Writing "| gzip -2cf > SolutionMonitor.gz"...
+Writing temporary file C:\\Users\\Engy\\AppData\\Local\\Temp\\flntgz-12202 ...
+Done.
+
+Writing data to E:\\uni\\year 2\\1st semester\\Biotransport\\Final Project\\geometry & meshing\\geometry_meshing_files\\dp4\\FFF-1\\Fluent\\FFF-1.ip ...
+	x-coord
+	y-coord
+	z-coord
+	pressure
+	x-velocity
+	y-velocity
+	z-velocity
+	k
+	omega
+	species-1
+	species-0
+Done.
+
+Performance Timer for 100 iterations on 2 compute nodes
+  Average wall-clock time per iteration:                1.010 sec
+  Global reductions per iteration:                        174 ops
+  Global reductions time per iteration:                 0.000 sec (0.0%)
+  Message count per iteration:                           2333 messages
+  Data transfer per iteration:                         25.604 MB
+  LE solves per iteration:                                  4 solves
+  LE wall-clock time per iteration:                     0.643 sec (63.7%)
+  LE coupled wall-clock time per iteration:             0.276 sec (27.3%)
+  LE global solves per iteration:                           8 solves
+  LE global wall-clock time per iteration:              0.003 sec (0.3%)
+  LE global matrix maximum size:                          188
+  AMG cycles per iteration:                             8.300 cycles
+  AMG coupled cycles per iteration:                     1.580 cycles
+  Relaxation sweeps per iteration:                       2180 sweeps
+  Relaxation exchanges per iteration:                       0 exchanges
+  LE early protections (stall) per iteration:           0.000 times
+  LE early protections (divergence) per iteration:      0.000 times
+  Total SVARS touched:                                    394
+
+  Total wall-clock time:                              100.951 sec
+
+Transcript Stop Time:  17:09:42, 01 Feb 2026 Egypt Standard Time 
+Total Transcript Time: 2 Minute 32 Second.

@@ -1,0 +1,24 @@
+﻿# 
+# This file contains the parameter values of the Design Points successfully updated by Ansys Workbench.
+# Project name: geometry_meshing
+# Creation date: 02/01/2026 16:56:20
+# 
+# 02/01/2026 16:56:20
+# The parameters defined in the project are:
+# ,P1 - inlet_velocity [m s^-1],P2 - Vmax [kg m^-3 s^-1],P4 - volAvgO2,P5 - min_concO2,P6 - Avg_WSS [Pa],P7 - pressure_in [Pa],P8 - pressure_out [Pa]
+# 
+# The following header line defines the name of the columns by reference to the parameters.
+Name,P1,P2,P4,P5,P6,P7,P8
+DP 0,0.0005,5E-05,0.049770307,0,0.0023895864,0.058889734,0
+DP 1,0.001,5E-05,0.049879285,0,0.0048820831,0.11840262,0
+DP 2,0.002,5E-05,0.049938767,0,0.0098272315,0.23705913,0
+DP 3,0.0005,0.0001,0.049530717,0,0.002389819,0.058895583,0
+DP 4,0.001,0.0001,0.049759707,0,0.0048823465,0.1184086,0
+DP 5,0.002,0.0001,0.04987773,0,0.0098274793,0.23706515,0
+DP 6,0.0005,0.0002,0.049064791,0,0.0023903034,0.058907343,0
+DP 7,0.001,0.0002,0.049517808,0,0.0048828265,0.11842053,0
+DP 8,0.002,0.0002,0.049750288,0,0.0098280031,0.23707713,0
+# 
+# A non parametric change occurred and invalidated design point results.
+# 02/05/2026 16:39:26
+# 

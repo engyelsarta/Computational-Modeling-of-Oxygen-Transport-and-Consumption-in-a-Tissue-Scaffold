@@ -1,0 +1,315 @@
+<FluentXMLReport>
+<version>
+Fluent
+Version: 3d, dp, pbns, spe, sstkw (3d, double precision, pressure-based,  species, SST k-omega)
+Release: 25.2.0
+Title: 
+</version>
+
+<Models>
+
+Models
+------
+
+   Model                        Settings                       
+   ---------------------------------------------------------
+   Space                        3D                             
+   Time                         Steady                         
+   Viscous                      SST k-omega turbulence model   
+   Heat Transfer                Disabled                       
+   Solidification and Melting   Disabled                       
+   Species                      Non-Reacting (2 species)       
+   Coupled Dispersed Phase      Disabled                       
+   NOx Pollutants               Disabled                       
+   SOx Pollutants               Disabled                       
+   Soot                         Disabled                       
+   Mercury Pollutants           Disabled                       
+   Structure                    Disabled                       
+   Acoustics                    Disabled                       
+   Eulerian Wall Film           Disabled                       
+   Potential/Electrochemistry   Disabled                       
+   Multiphase                   Disabled                       
+
+</Models>
+
+<MaterialProperties>
+Material Properties
+-------------------
+
+   Material: nitrogen (fluid)
+
+      Property           Units      Method     Value(s)    
+      --------------------------------------------------
+      Density            kg/m^3     constant   1.138       
+      Viscosity          kg/(m s)   constant   1.663e-05   
+      Molecular Weight   kg/kmol    constant   28.0134     
+
+   Material: mixture-template (mixture)
+
+      Property           Units      Method                       Value(s)           
+      ---------------------------------------------------------------------------
+      Mixture Species               names                        ((o2 h2o) () ())   
+      Density            kg/m^3     volume-weighted-mixing-law   #f                 
+      Viscosity          kg/(m s)   constant                     0.001              
+      Mass Diffusivity   m^2/s      constant-dilute-appx         (2e-09)            
+
+   Material: (oxygen . mixture-template) (fluid)
+
+      Property           Units     Method     Value(s)   
+      ------------------------------------------------
+      Density            kg/m^3    constant   1.2999     
+      Molecular Weight   kg/kmol   constant   31.9988    
+
+   Material: (water-vapor . mixture-template) (fluid)
+
+      Property           Units     Method     Value(s)   
+      ------------------------------------------------
+      Density            kg/m^3    constant   0.5542     
+      Molecular Weight   kg/kmol   constant   18.01534   
+
+   Material: air (fluid)
+
+      Property           Units      Method     Value(s)     
+      ---------------------------------------------------
+      Density            kg/m^3     constant   1.225        
+      Viscosity          kg/(m s)   constant   1.7894e-05   
+      Molecular Weight   kg/kmol    constant   28.966       
+
+   Material: aluminum (solid)
+
+      Property   Units    Method     Value(s)   
+      ---------------------------------------
+      Density    kg/m^3   constant   2719       
+
+</MaterialProperties>
+
+<CellZoneConditions>
+Cell Zone Conditions
+--------------------
+
+   Zones
+
+      name                  id   type    material           
+      ---------------------------------------------------
+      enclosure_enclosure   3    fluid   mixture-template   
+      porousity             6    solid   aluminum           
+
+   Setup Conditions
+
+      enclosure_enclosure
+
+         Condition               Value                                                                                                                                  
+         ------------------------------------------------------------------------------------------------------------------------------------------------------------
+         Material Name           mixture-template                                                                                                                       
+         Specify source terms?   yes                                                                                                                                    
+         Source Terms            ((mass) (x-momentum) (y-momentum) (z-momentum) (k) (omega) (species-0 ((profile __expr__ SourceO2) (inactive . #f) (constant . 0))))   
+         Frame Motion?           no                                                                                                                                     
+         Mesh Motion?            no                                                                                                                                     
+
+      porousity
+
+         Condition       Value      
+         ------------------------
+         Material Name   aluminum   
+         Frame Motion?   no         
+         Mesh Motion?    no         
+
+</CellZoneConditions>
+
+<BoundaryConditions>
+Boundary Conditions
+-------------------
+
+   Zones
+
+      name                   id   type              
+      -------------------------------------------
+      wall-16-shadow         20   wall              
+      wall-16                16   wall              
+      wall-5-shadow          19   wall              
+      wall-5                 5    wall              
+      wall-18                18   wall              
+      wall-17                17   wall              
+      wall-15                15   wall              
+      wall-14                14   wall              
+      inlet                  7    velocity-inlet    
+      outlet                 8    pressure-outlet   
+      walls                  9    wall              
+      contact_region-src     10   interface         
+      contact_region-trg     11   interface         
+      contact_region_2-src   12   interface         
+      contact_region_2-trg   13   interface         
+
+   Setup Conditions
+
+      wall-16-shadow
+
+         Condition   Value   
+         -----------------
+
+      wall-16
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      wall-5-shadow
+
+         Condition   Value   
+         -----------------
+
+      wall-5
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      wall-18
+
+         Condition   Value   
+         -----------------
+
+      wall-17
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      wall-15
+
+         Condition   Value   
+         -----------------
+
+      wall-14
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      inlet
+
+         Condition            Value                               
+         ------------------------------------------------------
+         Velocity Magnitude   (profile __expr__ inlet_velocity)   
+                              (((constant . 0.05) (profile  )))   
+
+      outlet
+
+         Condition   Value                            
+         ------------------------------------------
+         Backflow    (((constant . 1) (profile  )))   
+
+      walls
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      contact_region-src
+
+         Condition   Value     
+         -------------------
+                     wall-14   
+
+      contact_region-trg
+
+         Condition   Value     
+         -------------------
+                     wall-15   
+
+      contact_region_2-src
+
+         Condition   Value     
+         -------------------
+                     wall-17   
+
+      contact_region_2-trg
+
+         Condition   Value     
+         -------------------
+                     wall-18   
+
+</BoundaryConditions>
+
+<SolverSettings>
+Solver Settings
+---------------
+
+   Equations
+
+      Equation     Solved   
+      -------------------
+      Flow         yes      
+      Turbulence   yes      
+      o2           yes      
+
+   Numerics
+
+      Numeric                         Enabled   
+      ---------------------------------------
+      Absolute Velocity Formulation   yes       
+
+   Pseudo Time Explicit Relaxation Factors
+
+      Variable                    Relaxation Factor   
+      ---------------------------------------------
+      Density                     0.25                
+      Body Forces                 1                   
+      Turbulent Kinetic Energy    0.75                
+      Specific Dissipation Rate   0.75                
+      Turbulent Viscosity         1                   
+      o2                          0.75                
+      Explicit Momentum           0.30000001          
+      Explicit Pressure           0.30000001          
+
+   Linear Solver
+
+      Variable                    Solver Type   Termination Criterion   Residual Reduction Tolerance   
+      ----------------------------------------------------------------------------------------------
+      Flow                        F-Cycle       0.1                                                    
+      Turbulent Kinetic Energy    F-Cycle       0.1                                                    
+      Specific Dissipation Rate   F-Cycle       0.1                                                    
+      o2                          F-Cycle       0.1                                                    
+
+   Pressure-Velocity Coupling
+
+      Parameter                               Value     
+      -----------------------------------------------
+      Type                                    Coupled   
+      Pseudo Time Method (Global Time Step)   yes       
+
+   Discretization Scheme
+
+      Variable                    Scheme                
+      -----------------------------------------------
+      Pressure                    Second Order          
+      Momentum                    Second Order Upwind   
+      Turbulent Kinetic Energy    Second Order Upwind   
+      Specific Dissipation Rate   Second Order Upwind   
+      o2                          Second Order Upwind   
+
+   Solution Limits
+
+      Quantity                                 Limit    
+      -----------------------------------------------
+      Minimum Absolute Pressure [Pa]           1        
+      Maximum Absolute Pressure [Pa]           5e+10    
+      Minimum Static Temperature [K]           1        
+      Maximum Static Temperature [K]           5000     
+      Minimum Turb. Kinetic Energy [m^2/s^2]   1e-14    
+      Minimum Spec. Dissipation Rate [s^-1]    1e-20    
+      Maximum Turb. Viscosity Ratio            100000   
+
+</SolverSettings>
+
+</FluentXMLReport>
